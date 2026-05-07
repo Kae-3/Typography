@@ -1,0 +1,19 @@
+#t1{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: darkgreen;
+}
+#t2{
+    text-decoration: underline;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#t3{
+    text-decoration: line-through;
+    text-decoration-color: crimson;
+
+}
+#t4{
+    text-shadow: 3px 2px yellowgreen;
+    font-size: small;
+    box-shadow: 4px 1px purple;
+}
